@@ -1,0 +1,5 @@
+- PR은 reviewer로 팀원 전체 설정 -> 리뷰하고 머지
+  - merge는 최소 2명이 approve해야 가능
+- 관련된 이슈 closes #xx 로 설정
+- PR할 때 이전 PR의 커밋 메세지가 겹치는 경우 특정 메세지만 표현
+- PR시 file changed 들어가서 all commit말고 작업한 커밋만 설정하기.
