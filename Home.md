@@ -13,4 +13,4 @@
 | 5주차 |  [day21](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21) | [day22](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day22) | [day23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day23) | [day24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day24) | [day25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day25) |
 
 ### 주차별 회의
-1주차 : [기능명세]()
+1주차 : [기능명세](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-16.%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
