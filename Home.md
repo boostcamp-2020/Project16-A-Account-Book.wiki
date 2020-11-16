@@ -1,2 +1,9 @@
 ### 데일리 스크럼
-|[day1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day1)|
+| 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
+| ----- |:------:| ------ | ------ |:------:| ------ |
+| 1주차 | [day1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day1) | [day2](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day2) | [day3](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day3) | [day4](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day4) | [day5](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day5) |
+| 2주차 | [day6](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day6) | [day7](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day7) | [day8](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day8) | [day9](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day9) |
+| 3주차 | [day10](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day10) | [day11](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day11) | [day12](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day12) | [day13](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day13) | [day14](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day14) |
+| 4주차 | [day15](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day15) | [day16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day16) | [day17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day17) | [day18](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day18) | [day19](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day19) |
+| 5주차 | [day20](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day20) | [day21](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21) | [day22](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day22) | [day23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day23) | [day24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day24) |
+
