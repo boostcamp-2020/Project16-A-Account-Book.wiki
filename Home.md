@@ -14,3 +14,6 @@
 
 ### 주차별 회의
 1주차 : [기능명세](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-16.%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
+
+### 회고
+[1일](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-16%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
