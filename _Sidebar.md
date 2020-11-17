@@ -14,7 +14,7 @@
 
 - 데일리스크럼
   - [2020/11/16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day1)
-  - [2020/11/17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020.11.17-데일리-스크럼)
+  - [2020/11/17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day2)
   - [2020/11/18]()
   - [2020/11/19]()
   - [2020/11/20]()
