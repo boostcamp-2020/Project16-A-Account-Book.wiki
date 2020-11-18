@@ -1,12 +1,14 @@
-## Project
+## 📌 Project
 
-## Rules
+## 🤝 Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/그라운드-룰)
 - [PR](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/PR)  
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/코딩-컨벤션)
-## Documents
+## 📚 Documents
 
-## Memoirs
+## 📝 회의록
+- [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
+## 💬 Memoirs
 <details>
 <summary>
 1 주차 
