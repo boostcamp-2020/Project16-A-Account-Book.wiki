@@ -3,6 +3,13 @@
 - J114 양예진
 - J075 박상신
 - J081 박승환
+
+### 기술 스택 
+<img src="https://user-images.githubusercontent.com/44409642/99674728-c9ecfc80-2ab9-11eb-8039-06b9ebdc5e38.png"/>
+
+### 주차별 회의
+1주차 : [기능명세](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-16.%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
+
 ### 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
@@ -11,11 +18,6 @@
 | 3주차 | [day11](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day11) | [day12](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day12) | [day13](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day13) | [day14](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day14) | [day15](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day15) |
 | 4주차 | [day16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day16) | [day17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day17) | [day18](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day18) | [day19](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day19) | [day20](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day20) |
 | 5주차 |  [day21](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21) | [day22](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day22) | [day23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day23) | [day24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day24) | [day25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day25) |
-### 기술 스택 
-<img src="https://user-images.githubusercontent.com/44409642/99674728-c9ecfc80-2ab9-11eb-8039-06b9ebdc5e38.png"/>
-
-### 주차별 회의
-1주차 : [기능명세](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-16.%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
 
 ### 회고
 [1일](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-16%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
