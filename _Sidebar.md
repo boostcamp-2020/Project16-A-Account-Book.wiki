@@ -1,6 +1,7 @@
 ## 📌 Project
 - [API 설계](https://www.notion.so/API-ffe3f56c86a2479db6d2226999eabef2)
 - [DB 모델링](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/DB-modeling)
+- [기술 선정 이유](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 
 ## 🤝 Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/그라운드-룰)
