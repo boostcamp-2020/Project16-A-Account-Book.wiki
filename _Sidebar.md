@@ -13,6 +13,7 @@
 - [husky](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/husky)
 - [deploy](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Deploy)
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
+- [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 ## 📝 회의록
 - [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
 ## 💬 Memoirs
