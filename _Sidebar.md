@@ -10,7 +10,7 @@
 - [코딩 컨벤션](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/코딩-컨벤션)
 ## 📚 Documents
 - [Auto reviewer](https://www.notion.so/Auto-reviewer-45552156174d4b629501845e2ff59d65)
-- [husky](https://www.notion.so/husky-41e3a48bb8854becb847d1742584ed79)
+- [husky](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/husky)
 - [deploy](https://www.notion.so/Deploy-1ecddd37c60b41bcacc70cfe703c276d)
 - [프로젝트 설정](https://www.notion.so/d37bfd674155425191b451e69457a1d3)
 ## 📝 회의록
