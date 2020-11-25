@@ -22,3 +22,4 @@
 ### 회고
 [1일](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-16%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
 [첫번째 주 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A3%BC-%ED%9A%8C%EA%B3%A0)
+[두 번째 주 2일차 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-24%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
