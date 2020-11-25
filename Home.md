@@ -19,7 +19,7 @@
 | 4주차 | [day16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day16) | [day17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day17) | [day18](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day18) | [day19](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day19) | [day20](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day20) |
 | 5주차 |  [day21](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21) | [day22](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day22) | [day23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day23) | [day24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day24) | [day25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day25) |
 
-### 회고
+### 회고!
 [1일](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-16%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
 [첫번째 주 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A3%BC-%ED%9A%8C%EA%B3%A0)
 [2w2d](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-24%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
