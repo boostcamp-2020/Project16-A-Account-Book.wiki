@@ -43,7 +43,7 @@
   - [2020/11/26]()
   - [2020/11/27]()
 - 회고
-  - [2020/11/23]()
+  - [2020/11/23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-23-회고)
 </details>
 <details>
 <summary>
