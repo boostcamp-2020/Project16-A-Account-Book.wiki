@@ -15,7 +15,7 @@
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
 - [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 ## 🏢구조
-- [MainPage <-> TransactionStore]()
+- [MainPage <-> TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MainPage%EC%99%80-TransactionStore%EC%82%AC%EC%9D%B4%EC%9D%98-%EA%B5%AC%EC%A1%B0)
 ## 🧐논의
 - [Optimistic Update](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Optimistic-Update)
 
