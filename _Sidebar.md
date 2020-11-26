@@ -15,7 +15,7 @@
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
 - [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 ## 🧐논의
-- [Optimistic Update](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Optimistic Update)
+- [Optimistic Update](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Optimistic-Update)
 
 ## 📝 회의록
 - [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
