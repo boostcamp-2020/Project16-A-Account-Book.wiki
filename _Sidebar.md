@@ -15,7 +15,7 @@
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
 - [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 - [webpack-node-externals](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/webpack-node-externals)
-- [Mongoose Update 방식](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mongoose-document-udpate-%EB%B0%A9%EC%8B%9D)
+- [Mongoose Atomic Update 방식을 찾아서](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mongoose-document-udpate-%EB%B0%A9%EC%8B%9D)
 
 ## 🏢구조
 - [MainPage <-> TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MainPage%EC%99%80-TransactionStore%EC%82%AC%EC%9D%B4%EC%9D%98-%EA%B5%AC%EC%A1%B0)
