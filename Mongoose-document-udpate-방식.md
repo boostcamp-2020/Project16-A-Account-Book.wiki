@@ -1,5 +1,6 @@
 ## 🎯 해결하고 싶었던 것
 ![d](https://i.imgur.com/ImBdDPB.png)
+
 Account 컬렉션은 transaction 도큐먼트의 objectId를 자신의 필드인 transactions에 추가하여야 한다. 
 
 그 과정은 다음 두 가지 일을 해야 한다. 
