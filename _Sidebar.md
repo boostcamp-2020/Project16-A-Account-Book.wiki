@@ -20,7 +20,7 @@
 - [MainPage <-> TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MainPage%EC%99%80-TransactionStore%EC%82%AC%EC%9D%B4%EC%9D%98-%EA%B5%AC%EC%A1%B0)
 ## 🧐논의
 - [Optimistic Update](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Optimistic-Update)
-- [상태관리](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/상태관리를-어떻게-할-것인가-%3F)
+- [상태관리를 어떻게 할까](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/상태관리를-어떻게-할-것인가-%3F)
 - [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
 - [Mongoose Atomic Update 방식을 찾아서](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mongoose-document-udpate-%EB%B0%A9%EC%8B%9D)
 
