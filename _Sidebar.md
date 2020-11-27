@@ -98,4 +98,4 @@
 ## :memo: 피어세션
 <2주차>
 [24그룹](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2주차-피어세션--24그룹-)
-[25그룹]()
+[25그룹](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/25%EA%B7%B8%EB%A3%B9-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
