@@ -1,5 +1,6 @@
 ## 🎯 해결하고 싶었던 것
-![d](https://i.imgur.com/ImBdDPB.png)
+
+![https://i.imgur.com/ImBdDPB.png](https://i.imgur.com/ImBdDPB.png)
 
 Account 컬렉션은 transaction 도큐먼트의 objectId를 자신의 필드인 transactions에 추가하여야 한다. 
 
@@ -17,7 +18,7 @@ Account 컬렉션은 transaction 도큐먼트의 objectId를 자신의 필드인
 
 ## ✅ Update하는 여러 방법들
 
-우선 update를 하는 여러 방법들을 알게 되었따. 
+우선 update를 하는 여러 방법들을 찾아보았다.
 
 1. **in-memory update**
 
@@ -27,7 +28,7 @@ Account 컬렉션은 transaction 도큐먼트의 objectId를 자신의 필드인
     await targetAccount.save();
     ```
 
-    find를 해서 가져온 도큐먼트를 update한 후 save하는 방식이다. 이 방식은 도큐먼트를 가져온 후, save가 되기 전에 다른 쿼리에 의해 도큐먼트가 변경될 수 있다. 많은 경우에[ 
+    find를 해서 가져온 도큐먼트를 update한 후 save하는 방식이다. 이 방식은 도큐먼트를 가져온 후, save가 되기 전에 다른 쿼리에 의해 도큐먼트가 변경될 수 있다.
 
 2.  **findOneAndUpdate()**
 
@@ -93,21 +94,21 @@ q.update({ $set: { name: 'bob' }}).exec(); // executed
 
 - **upsert option**
 
-    upsert를 true로 주면, document가 있으면 update를 하고, 없으면, filter와 update를 결합하여 생성한다.
+upsert를 true로 주면, document가 있으면 update를 하고, 없으면, filter와 update를 결합하여 생성한다.
 
-    ```tsx
-    const filter = { name: 'Will Riker' };
-    const update = { age: 29 };
+```tsx
+const filter = { name: 'Will Riker' };
+const update = { age: 29 };
 
-    await Character.countDocuments(filter); // 0
+await Character.countDocuments(filter); // 0
 
-    let doc = await Character.findOneAndUpdate(filter, update, {
-      new: true,
-      upsert: true // Make this update into an upsert
-    });
-    doc.name; // Will Riker
-    doc.age; // 29
-    ```
+let doc = await Character.findOneAndUpdate(filter, update, {
+  new: true,
+  upsert: true // Make this update into an upsert
+});
+doc.name; // Will Riker
+doc.age; // 29
+```
 
 ### 출처
 
