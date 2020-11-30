@@ -151,7 +151,7 @@ class형태로 구현해서 쓰고 있었다. 2주차 피어세션에서 class�
 
 ![](https://i.imgur.com/jpRZa8s.png)
 
-사용하고 싶은 store를 불러온 다음 mobx-react의 useObserver API를 통해 obserable하게 만드는 방법이 있었다. ContextAPI를 사용하지 않아도 되서 매우 깔끔한 방식이었다. 하지만 useObserver API가 deplicated되어서 사용하기가 찝찝했다. 
+사용하고 싶은 store를 불러온 다음 mobx-react의 useObserver API를 통해 obserable하게 만드는 방법이 있었다. ContextAPI를 사용하지 않아도 되서 매우 깔끔한 방식이었다. 하지만 useObserver API가 deprecated되어서 사용하기가 찝찝했다. 
 
 ## Ver4. 공식문서대로
 
