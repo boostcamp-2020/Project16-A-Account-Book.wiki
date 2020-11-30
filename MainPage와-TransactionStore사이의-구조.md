@@ -1,5 +1,12 @@
 # MainPage와 TransactionStore사이의 구조
 
+![](https://i.imgur.com/nez6c8o.png)
+* 메인 페이지나 달력 페이지에서 selectedDate를 조작,
+* 가계부 리스트페이지에서 가계부 선택으로 accountObjId를 조작
+* store를 사용하는 컴포넌트에서 loadTransaction을 호출해 데이터 최신화
+
+
+## 이전 버전
 ![](https://i.imgur.com/TUAB6Yx.png)
 
 **데이터 가져올 때**
