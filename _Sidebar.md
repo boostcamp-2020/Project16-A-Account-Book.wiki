@@ -24,6 +24,7 @@
 - [상태관리를 어떻게 할까](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/상태관리를-어떻게-할-것인가-%3F)
 - [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
 - [Mongoose Atomic Update 방식을 찾아서](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mongoose-document-udpate-%EB%B0%A9%EC%8B%9D)
+- [MobX Best Practices는 어디에](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MobX-Best-Practices%EB%8A%94-%EC%96%B4%EB%94%94%EC%97%90)
 
 ## 💬 Memoirs
 <details>
