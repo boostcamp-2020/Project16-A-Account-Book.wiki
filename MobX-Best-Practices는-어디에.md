@@ -99,7 +99,7 @@ MobX는 자유롭게 쓸 수 있다는 것이 단점이었기 때문에 Best Pra
 
 MobX를 적극적으로 사용하고 싶었기 때문에 MobX의 computed를 이용해서 미리 많은 값을 만들어 두려고 했다. 1.의 값을 구하는 함수가 totalPrices이다. 이후 메인페이지의 거래내역들을 위한 컴포넌트도 이 TransactionStore에서 만들어 줄 지도 고민했다. 
 
-하지만 이렇게 만들게 되면 props를 전달받아 각 컴포넌트에게 위임하였던 컴포넌트 생성과정을 Mobx가 다 담당하게 되어서 모듈화가 잘 안된다는 단점이 있어서 가독성 향상을 위해 메인페이지에서 총 수입지출을 구하도록 수정했다.
+하지만 이렇게 만들게 되면 props를 전달받아 각 컴포넌트에게 위임하였던 컴포넌트 생성과정을 Mobx가 다 담당하게 된다. 이러면 store가 담당하는 일이 많아져 코드 복잡도가 상승한다. 이런 단점이 있어서 가독성 향상을 위해 메인페이지에서 총 수입지출을 구하도록 수정했다.
 
 ## Ver2. ContextAPI를 활용한 함수형
 
@@ -141,16 +141,15 @@ export const TransactionStoreProvider = ({ children }: any) => {
 
 ### 피어세션에서 왜 class형 쓰냐는 질문
 
-class형태로 구현해서 쓰려고 했는데 피어세션에서 class형으로 구현한 특별한 이유가 있냐는 질문을 받았다. 공식문서에서 그렇게 나와있어 사용했다고 답했는데 질문하신 캠퍼분의 팀은 React의 함수형+Hooks와 같이 mobx도 함수형으로 하려고 한다고 들었다. 
+class형태로 구현해서 쓰고 있었다. 2주차 피어세션에서 class형으로 구현한 특별한 이유가 있냐는 질문을 받았다. 공식문서에서 그렇게 나와있어 사용했다고 답했는데 질문하신 캠퍼분의 팀은 React의 함수형+Hooks와 같이 mobx도 함수형으로 하려고 한다고 들었다. 
 
-그래서 구글에서 mobx + react를 함수형으로 사용한 최신 practice를 검색해 봤지만 잘 나오지 않았다. 혹시 몰라 youtube에서 검색해 봤는데 만든지 5개월밖에 안된 강의 영상에서 contextAPI를 활용한 함수형으로 mobx를 사용하는 예제를 보게 되어 구현했다. 
+그래서 구글에서 mobx + react를 함수형으로 사용한 최신 practice를 검색해 봤지만 잘 나오지 않았다. 혹시 몰라 youtube에서 검색해 봤다. 만든지 5개월밖에 안된 강의 영상에서 contextAPI를 활용한 함수형으로 mobx를 사용하는 예제를 보게 되어 구현했다. 
 
 하지만 contextAPI를 이용해서 구현하는건 찝찝했고 항상 Provider로 사용하고자 하는 컴포넌트를 감싸줘야하는 것도 불편해보였다.
 
 ## Ver3. useObserver활용
 
 ![](https://i.imgur.com/jpRZa8s.png)
-
 
 사용하고 싶은 store를 불러온 다음 mobx-react의 useObserver API를 통해 obserable하게 만드는 방법이 있었다. ContextAPI를 사용하지 않아도 되서 매우 깔끔한 방식이었다. 하지만 useObserver API가 deplicated되어서 사용하기가 찝찝했다. 
 
