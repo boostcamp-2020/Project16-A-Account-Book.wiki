@@ -25,6 +25,7 @@
 - [Atomic Design 설계](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Atomic-Design-%EC%84%A4%EA%B3%84)
 - [Mongoose Atomic Update 방식을 찾아서](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mongoose-document-udpate-%EB%B0%A9%EC%8B%9D)
 - [MobX Best Practices는 어디에](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MobX-Best-Practices%EB%8A%94-%EC%96%B4%EB%94%94%EC%97%90)
+- [거래내역 스토어 관리](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EA%B1%B0%EB%9E%98%EB%82%B4%EC%97%AD-%EC%8A%A4%ED%86%A0%EC%96%B4-%EA%B8%B0%EA%B4%80-%EA%B4%80%EB%A6%AC%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%A0-%EA%B2%83%EC%9D%B8%EA%B0%80)
 
 ## 💬 Memoirs
 <details>
