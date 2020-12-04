@@ -20,5 +20,6 @@
 | 5주차 |  [day21](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21) | [day22](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day22) | [day23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day23) | [day24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day24) | [day25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day25) |
 
 ### 스프린트 회고
-- [첫 번째 주 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A3%BC-%ED%9A%8C%EA%B3%A0)
-- [두 번째 주 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [1주차 스프린트 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EC%B2%AB%EB%B2%88%EC%A7%B8-%EC%A3%BC-%ED%9A%8C%EA%B3%A0)
+- [2주차 스프린트 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
+- [3주차 스프린트 회고](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
