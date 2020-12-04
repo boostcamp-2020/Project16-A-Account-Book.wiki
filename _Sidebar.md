@@ -18,7 +18,7 @@
 - [webpack-node-externals](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/webpack-node-externals)
 
 ## 🏢구조
-- [MainPage <-> TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/MainPage%EC%99%80-TransactionStore%EC%82%AC%EC%9D%B4%EC%9D%98-%EA%B5%AC%EC%A1%B0)
+- [TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/TransactionStore-%EA%B5%AC%EC%A1%B0)
 - [GitHub OAuth 인증 과정 정리](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/GitHub-OAuth-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC)
 
 
