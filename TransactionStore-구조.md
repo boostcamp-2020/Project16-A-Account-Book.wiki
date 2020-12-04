@@ -1,4 +1,4 @@
-# MainPage와 TransactionStore사이의 구조
+# TransactionStore 구조
 
 ![](https://i.imgur.com/q5FVvpx.png)
 
