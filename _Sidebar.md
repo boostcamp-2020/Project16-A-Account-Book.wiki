@@ -41,7 +41,6 @@
   - [2020/11/17](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day2)
   - [2020/11/18](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%5Bday3%5D%6020.11.18-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/11/19](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-19-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [2020/11/20]()
 - 회고
   - [2020/11/16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11%EC%9B%94-16%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
   - [2020/11/18](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%5Bday3%5D2020.11.18-%ED%9A%8C%EA%B3%A0) 
@@ -55,14 +54,10 @@
   - [2020/11/23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24-데일리-스크럼)
   - [2020/11/24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/11/25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-25-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [2020/11/26]()
-  - [2020/11/27]()
 - 회고
   - [2020/11/23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-23-회고)
   - [2020/11/24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24%ED%9A%8C%EA%B3%A0)
   - [2020/11/25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-25-%ED%9A%8C%EA%B3%A0)
-  - [2020/11/26]()
-  - [2020/11/27]()
 </details>
 <details>
 <summary>
@@ -79,7 +74,6 @@
   - [2020/12/1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-01-%ED%9A%8C%EA%B3%A0)
   - [2020/12/2](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%23-2020-12-02-%ED%9A%8C%EA%B3%A0)
   - [2020/12/3](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/12%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
-  - [2020/12/4](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-04-회고)
 </details>
 <details>
 <summary>
