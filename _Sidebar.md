@@ -4,7 +4,7 @@
 - [DB 모델링](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/DB-modeling)
 - [기술 선정 이유](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EA%B8%B0%EC%88%A0-%EC%84%A0%EC%A0%95-%EC%9D%B4%EC%9C%A0)
 - [Feature list](https://www.notion.so/Feature-List-a83e675901df442a808a6d5b1b4368c7)
-- [화면 명세서](https://docs.google.com/presentation/d/1pxfKEJEUQ22X5yblftxCvUItf82G1r_LM7jw_6rZU8w/edit#slide=id.gac9b53190c_0_3)
+- [화면 명세서](https://docs.google.com/presentation/d/1pxfKEJEUQ22X5yblftxCvUItf82G1r_LM7jw_6rZU8w/edit#slide=id.gac9b53190c_5_42)
 ## 🤝 Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/그라운드-룰)
 - [PR](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/PR)  
