@@ -82,7 +82,7 @@
 
 - 데일리스크럼
   - [2020/12/7](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-07-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D)
-  - [2020/12/8]()
+  - [2020/12/8](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day17-2020-12-08-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/9]()
   - [2020/12/10]()
   - [2020/12/11]()
