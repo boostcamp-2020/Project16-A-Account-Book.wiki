@@ -88,7 +88,7 @@
   - [2020/12/11]()
 - 회고
   - [2020/12/7](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-07-%ED%9A%8C%EA%B3%A0)
-  - [2020/12/8]()
+  - [2020/12/8](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-08-%ED%9A%8C%EA%B3%A0)
   - [2020/12/9]()
   - [2020/12/10]()
   - [2020/12/11]()
