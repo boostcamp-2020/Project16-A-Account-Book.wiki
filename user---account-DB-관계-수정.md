@@ -1,4 +1,3 @@
-## user - account DB 관계 수정
 
 ### 기존 구조와 구현하고자 했던 것
 ![](https://i.imgur.com/wOO0Hx7.png)
