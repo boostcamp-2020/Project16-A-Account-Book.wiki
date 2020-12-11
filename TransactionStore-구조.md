@@ -1,8 +1,11 @@
 # TransactionStore 구조
 
-![](https://i.imgur.com/q5FVvpx.png)
+![](https://i.imgur.com/aB1th4s.png)
 
 ## 이전 버전
+
+![](https://i.imgur.com/q5FVvpx.png)
+
 
 ![](https://i.imgur.com/nez6c8o.png)
 * 메인 페이지나 달력 페이지에서 selectedDate를 조작,
