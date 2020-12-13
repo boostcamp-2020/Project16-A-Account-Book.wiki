@@ -18,7 +18,7 @@
 - [프로젝트 설정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/프로젝트-설정)
 - [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 - [webpack-node-externals](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/webpack-node-externals)
-
+- [프록시](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Nginx로-웹-서비스-구동하기)
 ## 🏢구조
 - [TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/TransactionStore-%EA%B5%AC%EC%A1%B0)
 - [GitHub OAuth 인증 과정 정리](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/GitHub-OAuth-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC)
