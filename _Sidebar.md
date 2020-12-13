@@ -6,6 +6,7 @@
 - [Feature list](https://www.notion.so/Feature-List-a83e675901df442a808a6d5b1b4368c7)
 - [화면 명세서](https://docs.google.com/presentation/d/1pxfKEJEUQ22X5yblftxCvUItf82G1r_LM7jw_6rZU8w/edit#slide=id.gac9b53190c_5_42)
 - [프로젝트 구동 방법](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B5%AC%EB%8F%99-%EB%B0%A9%EB%B2%95)
+- [기술 특장점]()
 ## 🤝 Rules
 - [그라운드 룰](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/그라운드-룰)
 - [PR](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/PR)  
