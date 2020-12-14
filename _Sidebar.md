@@ -104,7 +104,7 @@
 </summary>
 
 - 데일리스크럼
-  - [2020/12/14]()
+  - [2020/12/14](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day21)
   - [2020/12/15]()
   - [2020/12/16]()
   - [2020/12/17]()
