@@ -5,7 +5,7 @@
 | [dbstjrwnekd](https://github.com/dbstjrwnekd) | [yejineee](https://github.com/yejineee) | [pkiop](https://github.com/pkiop) | [rolled-potatoes](https://github.com/rolled-potatoes) |
 
 ### 기술 스택 
-<img src="https://user-images.githubusercontent.com/44409642/99674728-c9ecfc80-2ab9-11eb-8039-06b9ebdc5e38.png"/>
+<img width="705" alt="스크린샷 2020-12-13 오전 11 54 13" src="https://user-images.githubusercontent.com/44409642/102047836-51abf980-3e21-11eb-85b2-2ce3f8c4f29e.png">
 
 ### 주차별 회의
 1주차 : [기능명세](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/11-16.%EA%B8%B0%EB%8A%A5%EB%AA%85%EC%84%B8)
