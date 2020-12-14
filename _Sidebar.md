@@ -92,13 +92,10 @@
   - [2020/12/8](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day17-2020-12-08-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/9](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day18)
   - [2020/12/10](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
-  - [2020/12/11]()
 - 회고
   - [2020/12/7](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-07-%ED%9A%8C%EA%B3%A0)
   - [2020/12/8](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-08-%ED%9A%8C%EA%B3%A0)
   - [2020/12/9](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-09-%ED%9A%8C%EA%B3%A0)
-  - [2020/12/10]()
-  - [2020/12/11]()
 </details>
 <details>
 <summary>
