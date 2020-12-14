@@ -80,6 +80,7 @@
   - [2020/12/1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-01-%ED%9A%8C%EA%B3%A0)
   - [2020/12/2](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%23-2020-12-02-%ED%9A%8C%EA%B3%A0)
   - [2020/12/3](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/12%EC%9B%94-3%EC%9D%BC-%ED%9A%8C%EA%B3%A0)
+  - [2020/12/4](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/3%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 </details>
 <details>
 <summary>
