@@ -69,6 +69,7 @@
 </summary>
 
 - 데일리스크럼
+  - [2020/11/30](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day11)
   - [2020/12/1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-01-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/2](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%23-2020-12-02-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/3](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day14)
