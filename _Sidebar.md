@@ -58,6 +58,7 @@
   - [2020/11/23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24-데일리-스크럼)
   - [2020/11/24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/11/25](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-25-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
+  - [2020/11/26](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-26-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - 회고
   - [2020/11/23](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-23-회고)
   - [2020/11/24](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-11-24%ED%9A%8C%EA%B3%A0)
@@ -69,7 +70,6 @@
 </summary>
 
 - 데일리스크럼
-  - [2020/11/30](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day11)
   - [2020/12/1](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-01-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/2](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%23-2020-12-02-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
   - [2020/12/3](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/day14)
