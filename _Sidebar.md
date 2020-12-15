@@ -20,6 +20,7 @@
 - [Mobx](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Mobx)
 - [webpack-node-externals](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/webpack-node-externals)
 - [프록시](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/Nginx로-웹-서비스-구동하기)
+
 ## 🏢구조
 - [TransactionStore](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/TransactionStore-%EA%B5%AC%EC%A1%B0)
 - [GitHub OAuth 인증 과정 정리](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/GitHub-OAuth-%EC%9D%B8%EC%A6%9D-%EA%B3%BC%EC%A0%95-%EC%A0%95%EB%A6%AC)
@@ -35,6 +36,8 @@
 - [user-account DB관계 수정](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/user---account-DB-%EA%B4%80%EA%B3%84-%EC%88%98%EC%A0%95)
 - [알림 기능 구현](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%EC%95%8C%EB%9E%8C-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
+## ⚽️ TroubleShooting
+- [통계페이지 렌더링 빠르게 하기 대작전](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/%ED%86%B5%EA%B3%84%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A0%8C%EB%8D%94%EB%A7%81%EC%9D%84-%EB%B9%A0%EB%A5%B4%EA%B2%8C-%ED%95%98%EA%B8%B0-%EB%8C%80%EC%9E%91%EC%A0%84)
 ## 💬 Memoirs
 <details>
 <summary>
