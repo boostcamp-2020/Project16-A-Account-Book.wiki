@@ -115,6 +115,7 @@
 - 회고
   - [2020/12/14](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/20%EB%85%84-12%EC%9B%94-14%EC%9D%BC-%EC%A7%A7%EC%9D%80-%ED%9A%8C%EA%B3%A0)
   - [2020/12/15](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-15-%ED%9A%8C%EA%B3%A0)
+  - [2020/12/16](https://github.com/boostcamp-2020/Project16-A-Account-Book/wiki/2020-12-16-%ED%9A%8C%EA%B3%A0)
 </details>
 
 ## :memo: 피어세션
